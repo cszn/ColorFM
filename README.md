@@ -51,6 +51,12 @@
 </p>
 
 ---
+📣 NEWS:
+----------
+
+**[2026-12-07]** We further evaluated ColorFM-L on two public benchmarks, [StyleNAS](https://github.com/pkuanjie/StyleNAS) and [PST50](https://huggingface.co/datasets/zrgong/PST50). Results are reported in [Quantitative Results](#quantitative-results).
+
+**[2026-10-12]** Pre-generated Stage 1 training pairs are available on [Hugging Face](https://huggingface.co/datasets/heyh97791/ColorFM).
 
 <details>
 <summary><strong>Table of Contents</strong></summary>
@@ -154,6 +160,15 @@ The following table compares ColorFM with existing color transfer methods in ter
 <p align="center">
   <img src="static/images/method/quantitative-results.jpg" width="100%" alt="Quantitative comparison with existing color transfer methods"/>
 </p>
+
+ColorFM-L on additional evaluation sets (inference at the native image resolution):
+
+| Evaluation set | Pairs | Style ↑ | Content ↑ | Dist. to Ideal ↓ | Lipschitz ↓ |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| [StyleNAS](https://github.com/pkuanjie/StyleNAS) | 40 | 0.8437 | 0.7148 | 0.3252 | 2.2495 |
+| [PST50](https://huggingface.co/datasets/zrgong/PST50) (`content_709` + `paired_style`) | 50 | 0.9110 | 0.7699 | 0.2467 | 2.6609 |
+
+Thumbnail overview: [StyleNAS](static/bench/stylenas.jpg) &nbsp;|&nbsp; [PST50](static/bench/pst.jpg)
 
 Installation
 ----------
