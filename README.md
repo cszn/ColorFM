@@ -141,6 +141,16 @@ Video Color Transfer
   <img src="static/videos/video-transfer-02.gif" height="190px" alt="Video color transfer example 2"/>
 </p>
 
+#### Live Photo Color Alignment
+
+<p align="center">
+  <img src="static/videos/live-photo-alignment.webp" width="66%" alt="Synchronized original and color-aligned videos of a street at dusk"/><img src="static/videos/live-photo-key.webp" width="33%" alt="Camera ISP-processed key photo from the same Live Photo"/>
+</p>
+
+<p align="center">
+  <em>We match the video’s colors to the ISP-processed key photo from an iPhone 16 Pro Max.</em>
+</p>
+
 Method
 ----------
 
